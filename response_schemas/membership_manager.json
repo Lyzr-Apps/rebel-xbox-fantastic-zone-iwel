@@ -1,0 +1,26 @@
+{
+  "agent_name": "Membership Manager Agent",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "type": "object",
+    "properties": {
+      "requests": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "name": { "type": "string" },
+            "email": { "type": "string" },
+            "gamertag": { "type": "string" },
+            "reason": { "type": "string" },
+            "status": { "type": "string" }
+          }
+        }
+      },
+      "summary": { "type": "string" },
+      "action_taken": { "type": "string" }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "agent_name": "Notifications & Contracts Agent",
+  "agent_id": "69992e37cfb4f05aa49ea723",
+  "description": "Helps admin draft, format, and publish club announcements, rules, and usage contracts to the member notification board.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "title": "string",
+      "type": "string",
+      "content": "string",
+      "priority": "string",
+      "requires_acknowledgment": "boolean",
+      "summary": "string"
+    }
+  },
+  "example_response": {
+    "result": {
+      "title": "sample string",
+      "type": "sample string",
+      "content": "sample string",
+      "priority": "sample string",
+      "requires_acknowledgment": false,
+      "summary": "sample string"
+    }
+  }
+}

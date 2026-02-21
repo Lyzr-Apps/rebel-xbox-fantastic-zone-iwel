@@ -1,0 +1,27 @@
+{
+  "agents": {
+    "membership_manager": {
+      "agent_id": "69992e4c37b6d94b64a41a4a",
+      "name": "Membership Manager Agent",
+      "has_tools": true,
+      "tools": ["GMAIL_FETCH_EMAILS", "GMAIL_SEND_EMAIL", "GMAIL_REPLY_TO_THREAD"]
+    },
+    "merchandise_assistant": {
+      "agent_id": "69992e375d02b31774efd8a4",
+      "name": "Merchandise Assistant Agent",
+      "has_knowledge_base": true,
+      "rag_id": "69992e0fe12ce168202f97af"
+    },
+    "notifications_contracts": {
+      "agent_id": "69992e37cfb4f05aa49ea723",
+      "name": "Notifications & Contracts Agent",
+      "has_tools": false
+    }
+  },
+  "knowledge_bases": {
+    "merchandise_catalog": {
+      "rag_id": "69992e0fe12ce168202f97af",
+      "name": "Rebel Society Merchandise Catalog"
+    }
+  }
+}

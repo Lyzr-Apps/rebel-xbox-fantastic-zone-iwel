@@ -1,0 +1,51 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Input",
+      "nodeCategory": "input",
+      "position": { "x": 400, "y": 50 }
+    },
+    {
+      "id": "membership_agent",
+      "type": "Agent",
+      "label": "Membership Manager Agent",
+      "nodeCategory": "agent",
+      "position": { "x": 100, "y": 250 }
+    },
+    {
+      "id": "merchandise_agent",
+      "type": "Agent",
+      "label": "Merchandise Assistant Agent",
+      "nodeCategory": "agent",
+      "position": { "x": 400, "y": 250 }
+    },
+    {
+      "id": "notifications_agent",
+      "type": "Agent",
+      "label": "Notifications & Contracts Agent",
+      "nodeCategory": "agent",
+      "position": { "x": 700, "y": 250 }
+    }
+  ],
+  "edges": [
+    { "source": "input_node", "target": "membership_agent" },
+    { "source": "input_node", "target": "merchandise_agent" },
+    { "source": "input_node", "target": "notifications_agent" }
+  ],
+  "agents": {
+    "membership_manager": {
+      "id": "69992e4c37b6d94b64a41a4a",
+      "name": "Membership Manager Agent"
+    },
+    "merchandise_assistant": {
+      "id": "69992e375d02b31774efd8a4",
+      "name": "Merchandise Assistant Agent"
+    },
+    "notifications_contracts": {
+      "id": "69992e37cfb4f05aa49ea723",
+      "name": "Notifications & Contracts Agent"
+    }
+  }
+}

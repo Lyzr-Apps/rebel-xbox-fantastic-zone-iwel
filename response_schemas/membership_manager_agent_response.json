@@ -1,0 +1,38 @@
+{
+  "agent_name": "Membership Manager Agent",
+  "agent_id": "69992e4c37b6d94b64a41a4a",
+  "description": "Monitors Gmail for new membership requests, parses applicant details, and sends approval or denial emails on behalf of the admin. Manages the full email-based access control workflow for the Rebel Society Club of Xbox.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "requests": [
+        {
+          "name": "string",
+          "email": "string",
+          "gamertag": "string",
+          "reason": "string",
+          "status": "string"
+        }
+      ],
+      "summary": "string",
+      "action_taken": "string"
+    }
+  },
+  "example_response": {
+    "result": {
+      "requests": [
+        {
+          "name": "sample string",
+          "email": "sample string",
+          "gamertag": "sample string",
+          "reason": "sample string",
+          "status": "sample string"
+        }
+      ],
+      "summary": "sample string",
+      "action_taken": "sample string"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "agent_name": "Merchandise Assistant Agent",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "type": "object",
+    "properties": {
+      "answer": { "type": "string" },
+      "products_mentioned": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "name": { "type": "string" },
+            "price": { "type": "string" },
+            "available": { "type": "boolean" }
+          }
+        }
+      },
+      "follow_up_suggestion": { "type": "string" }
+    }
+  }
+}

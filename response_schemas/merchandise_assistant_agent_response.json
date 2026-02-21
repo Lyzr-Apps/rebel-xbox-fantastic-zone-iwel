@@ -1,0 +1,34 @@
+{
+  "agent_name": "Merchandise Assistant Agent",
+  "agent_id": "69992e375d02b31774efd8a4",
+  "description": "Chatbot that answers member questions about merchandise \u2014 products, pricing, sizes, availability, and order info \u2014 using the product catalog knowledge base.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "answer": "string",
+      "products_mentioned": [
+        {
+          "name": "string",
+          "price": "string",
+          "available": "boolean"
+        }
+      ],
+      "follow_up_suggestion": "string"
+    }
+  },
+  "example_response": {
+    "result": {
+      "answer": "sample string",
+      "products_mentioned": [
+        {
+          "name": "sample string",
+          "price": "sample string",
+          "available": false
+        }
+      ],
+      "follow_up_suggestion": "sample string"
+    }
+  }
+}
